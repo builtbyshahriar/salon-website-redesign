@@ -1,0 +1,2089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Xpressions Salon | Luxury Barber & Styling Studio | North Las Vegas</title>
+    <!-- Font Awesome Icons 6.4.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Cinzel & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Poppins:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================================================
+           1. CORE SYSTEM VARIABLES & GLOBAL RESET
+           ========================================================================== */
+        :root {
+            --primary-red: #D32F2F;
+            --primary-dark-red: #8B0000;
+            --accent-gold: #D4AF37;
+            --accent-gold-light: #F3E5AB;
+            --accent-gold-dark: #996515;
+            --bg-pure-black: #050505;
+            --bg-dark-matte: #0D0D0D;
+            --bg-card-dark: #141414;
+            --bg-card-hover: #1E1E1E;
+            --bg-glass: rgba(20, 20, 20, 0.85);
+            --text-pure-white: #FFFFFF;
+            --text-off-white: #E0E0E0;
+            --text-muted: #9E9E9E;
+            --text-dim: #666666;
+            --font-display: 'Cinzel', serif;
+            --font-body: 'Poppins', sans-serif;
+            --font-accent: 'Playfair Display', serif;
+            --glow-red: 0 0 30px rgba(211, 47, 47, 0.5);
+            --glow-gold: 0 0 25px rgba(212, 175, 55, 0.4);
+            --transition-fast: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-smooth: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            --transition-slow: all 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+            --border-subtle: 1px solid rgba(255, 255, 255, 0.08);
+            --border-gold: 1px solid rgba(212, 175, 55, 0.3);
+            --border-red: 1px solid rgba(211, 47, 47, 0.4);
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-pure-black);
+            color: var(--text-off-white);
+            font-family: var(--font-body);
+            overflow-x: hidden;
+            line-height: 1.7;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-fast);
+        }
+
+        ul, ol {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        button, input, select, textarea {
+            font-family: inherit;
+            font-size: inherit;
+            outline: none;
+            border: none;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--primary-red), var(--accent-gold-dark));
+            border-radius: 6px;
+            border: 2px solid #000;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, var(--accent-gold), var(--primary-red));
+        }
+
+        /* Selection Style */
+        ::selection {
+            background: var(--primary-red);
+            color: #fff;
+        }
+
+        /* ==========================================================================
+           2. ANIMATED BARBER POLE TOP BAR & HEADER
+           ========================================================================== */
+        .barber-pole-top {
+            height: 6px;
+            width: 100%;
+            background: repeating-linear-gradient(
+                -45deg,
+                #FFFFFF,
+                #FFFFFF 15px,
+                var(--primary-red) 15px,
+                var(--primary-red) 30px,
+                #0D2C54 30px,
+                #0D2C54 45px
+            );
+            background-size: 200% 100%;
+            animation: barberPoleFlow 4s linear infinite;
+            position: relative;
+            z-index: 1001;
+        }
+
+        @keyframes barberPoleFlow {
+            0% { background-position: 0 0; }
+            100% { background-position: 90px 0; }
+        }
+
+        .header-top-info {
+            background-color: #000000;
+            border-bottom: var(--border-subtle);
+            padding: 10px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            position: relative;
+            z-index: 1000;
+        }
+
+        .top-info-group {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .top-info-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-muted);
+            transition: var(--transition-fast);
+        }
+
+        .top-info-item:hover {
+            color: var(--accent-gold);
+        }
+
+        .top-info-item i {
+            color: var(--primary-red);
+            font-size: 1rem;
+        }
+
+        .top-social-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .top-social-links a {
+            color: var(--text-muted);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.04);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition-smooth);
+        }
+
+        .top-social-links a:hover {
+            background: var(--primary-red);
+            color: #ffffff;
+            border-color: var(--primary-red);
+            transform: translateY(-3px) rotate(8deg);
+            box-shadow: var(--glow-red);
+        }
+
+        /* Main Navbar */
+        .navbar-main {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 999;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            transition: var(--transition-smooth);
+        }
+
+        .brand-logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand-logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary-red), var(--primary-dark-red));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.5rem;
+            box-shadow: var(--glow-red);
+            border: var(--border-gold);
+            animation: pulseIcon 3s infinite alternate;
+        }
+
+        @keyframes pulseIcon {
+            0% { transform: scale(1); box-shadow: 0 0 15px rgba(211, 47, 47, 0.4); }
+            100% { transform: scale(1.08); box-shadow: 0 0 25px rgba(212, 175, 55, 0.6); }
+        }
+
+        .brand-text-block {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: #ffffff;
+            line-height: 1;
+        }
+
+        .brand-name span {
+            color: var(--primary-red);
+            text-shadow: 0 0 10px rgba(211, 47, 47, 0.5);
+        }
+
+        .brand-tagline {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--accent-gold);
+            font-weight: 500;
+            margin-top: 4px;
+        }
+
+        .nav-menu-links {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .nav-menu-links a {
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-off-white);
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-menu-links a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-red), var(--accent-gold));
+            transition: var(--transition-smooth);
+            transform: translateX(-50%);
+        }
+
+        .nav-menu-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .nav-menu-links a:hover::before {
+            width: 100%;
+        }
+
+        .btn-header-cta {
+            background: linear-gradient(135deg, var(--primary-red) 0%, #900C3F 100%);
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: var(--glow-red);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-header-cta::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(60deg, transparent, rgba(255,255,255,0.25), transparent);
+            transform: rotate(30deg);
+            transition: var(--transition-slow);
+        }
+
+        .btn-header-cta:hover::after {
+            left: 100%;
+        }
+
+        .btn-header-cta:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 0 35px rgba(211, 47, 47, 0.8), 0 0 15px rgba(212, 175, 55, 0.5);
+            background: linear-gradient(135deg, #900C3F 0%, var(--primary-red) 100%);
+        }
+
+        .mobile-hamburger {
+            display: none;
+            font-size: 1.8rem;
+            color: var(--text-pure-white);
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           3. ULTRA-LUXURY FULL-SCREEN ANIMATED HERO SECTION
+           ========================================================================== */
+        .hero-section-full {
+            position: relative;
+            min-height: 92vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 6%;
+            overflow: hidden;
+            background-color: var(--bg-pure-black);
+        }
+
+        /* Full Hero Background Layer with Floating Real Barber Graphic */
+        .hero-bg-layer {
+            position: absolute;
+            inset: 0;
+            background: 
+                linear-gradient(90deg, rgba(5,5,5,0.95) 0%, rgba(5,5,5,0.7) 50%, rgba(5,5,5,0.9) 100%),
+                url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2000&q=90') no-repeat center center/cover;
+            filter: brightness(0.85) contrast(1.1);
+            animation: heroKenBurns 20s infinite alternate linear;
+            z-index: 1;
+        }
+
+        @keyframes heroKenBurns {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+
+        /* Overlay Particle Canvas Effect Layer */
+        .hero-overlay-graphic {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 70% 50%, rgba(211, 47, 47, 0.18) 0%, transparent 60%);
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        /* Animated Scissors Watermark */
+        .hero-watermark-scissors {
+            position: absolute;
+            right: -5%;
+            top: 20%;
+            font-size: 40vw;
+            color: rgba(212, 175, 55, 0.03);
+            pointer-events: none;
+            z-index: 2;
+            animation: floatingScissorsMain 12s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatingScissorsMain {
+            0% { transform: rotate(0deg) scale(1); }
+            100% { transform: rotate(18deg) scale(1.08); }
+        }
+
+        .hero-content-box {
+            position: relative;
+            z-index: 5;
+            max-width: 680px;
+        }
+
+        .hero-badge-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(211, 47, 47, 0.15);
+            border: 1px solid var(--primary-red);
+            padding: 8px 22px;
+            border-radius: 40px;
+            color: var(--accent-gold-light);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 20px rgba(211, 47, 47, 0.3);
+            animation: glowPill 2s infinite alternate;
+        }
+
+        @keyframes glowPill {
+            0% { border-color: var(--primary-red); box-shadow: 0 0 15px rgba(211, 47, 47, 0.3); }
+            100% { border-color: var(--accent-gold); box-shadow: 0 0 25px rgba(212, 175, 55, 0.6); }
+        }
+
+        .hero-main-title {
+            font-family: var(--font-display);
+            font-size: 3.8rem;
+            font-weight: 900;
+            line-height: 1.1;
+            color: #ffffff;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-main-title .gradient-text-red {
+            background: linear-gradient(135deg, #ffffff 0%, var(--primary-red) 60%, var(--accent-gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+            filter: drop-shadow(0 0 10px rgba(211, 47, 47, 0.4));
+        }
+
+        .hero-main-title .gold-accent {
+            color: var(--accent-gold);
+            font-family: var(--font-accent);
+            font-style: italic;
+            text-transform: none;
+            font-weight: 400;
+        }
+
+        .hero-sub-text {
+            font-size: 1.15rem;
+            color: var(--text-off-white);
+            margin-bottom: 40px;
+            font-weight: 300;
+            line-height: 1.8;
+            border-left: 3px solid var(--primary-red);
+            padding-left: 20px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        .btn-gold-glow {
+            background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-dark) 100%);
+            color: #000000;
+            padding: 16px 36px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: var(--glow-gold);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: var(--transition-smooth);
+            border: 1px solid #fff;
+        }
+
+        .btn-gold-glow:hover {
+            transform: translateY(-4px) scale(1.04);
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.9);
+            background: linear-gradient(135deg, #ffffff 0%, var(--accent-gold) 100%);
+        }
+
+        .btn-outline-white {
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            color: #ffffff;
+            padding: 15px 32px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition-smooth);
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-outline-white:hover {
+            border-color: var(--primary-red);
+            background: var(--primary-red);
+            color: #ffffff;
+            transform: translateY(-4px);
+            box-shadow: var(--glow-red);
+        }
+
+        /* Interactive Motion Graphics Stage Box on Right Side */
+        .hero-stage-visual {
+            position: relative;
+            z-index: 5;
+            width: 480px;
+            height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stage-orbit-ring-1 {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 2px dashed rgba(212, 175, 55, 0.5);
+            border-radius: 50%;
+            animation: spinClockwise 30s linear infinite;
+        }
+
+        .stage-orbit-ring-2 {
+            position: absolute;
+            width: 82%;
+            height: 82%;
+            border: 2px solid rgba(211, 47, 47, 0.4);
+            border-radius: 50%;
+            animation: spinCounterClockwise 20s linear infinite;
+        }
+
+        @keyframes spinClockwise {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes spinCounterClockwise {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(-360deg); }
+        }
+
+        /* Central Moving Barber Cut Visual Frame */
+        .hero-image-frame {
+            position: relative;
+            width: 76%;
+            height: 76%;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid var(--accent-gold);
+            box-shadow: 0 0 50px rgba(211, 47, 47, 0.8), 0 0 20px rgba(212, 175, 55, 0.6);
+        }
+
+        .hero-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(1.05) contrast(1.15);
+            animation: pulseZoomImage 8s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulseZoomImage {
+            0% { transform: scale(1) rotate(0deg); }
+            100% { transform: scale(1.15) rotate(3deg); }
+        }
+
+        /* Animated Scissors Snip Effect Icon on Stage */
+        .hero-cutting-icon-fx {
+            position: absolute;
+            top: 8%;
+            right: 8%;
+            font-size: 3.8rem;
+            color: var(--accent-gold);
+            filter: drop-shadow(0 0 15px rgba(0,0,0,0.9));
+            animation: snippingScissorsAction 0.7s ease-in-out infinite alternate;
+            z-index: 10;
+        }
+
+        @keyframes snippingScissorsAction {
+            0% { transform: rotate(0deg) scale(1); }
+            100% { transform: rotate(-30deg) scale(1.2); color: var(--primary-red); }
+        }
+
+        /* Floating Live Hair Strands */
+        .hair-strand-particle {
+            position: absolute;
+            width: 3px;
+            height: 22px;
+            background: linear-gradient(180deg, #fff, transparent);
+            border-radius: 2px;
+            animation: dropHairStrand 3s linear infinite;
+        }
+
+        @keyframes dropHairStrand {
+            0% { opacity: 1; transform: translateY(-40px) rotate(0deg); }
+            100% { opacity: 0; transform: translateY(220px) rotate(220deg); }
+        }
+
+        /* Floating Stat Box on Stage */
+        .stage-stat-badge {
+            position: absolute;
+            bottom: 5%;
+            left: -10%;
+            background: rgba(15, 15, 15, 0.95);
+            border: var(--border-gold);
+            backdrop-filter: blur(10px);
+            padding: 12px 24px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+            z-index: 10;
+            animation: floatBadge 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatBadge {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-12px); }
+        }
+
+        .stage-stat-badge i {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+        }
+
+        .stat-badge-info h4 {
+            font-size: 1.1rem;
+            color: #fff;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .stat-badge-info p {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        /* ==========================================================================
+           4. SPECIAL OFFER BANNER SECTION (WEDNESDAY OFFER)
+           ========================================================================== */
+        .offer-banner-section {
+            background: linear-gradient(135deg, #1f0303 0%, #4a0000 50%, #1f0303 100%);
+            border-top: 2px solid var(--primary-red);
+            border-bottom: 2px solid var(--accent-gold);
+            padding: 60px 6%;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 0 50px rgba(0,0,0,0.8);
+        }
+
+        .offer-bg-graphic {
+            position: absolute;
+            top: 50%;
+            right: 2%;
+            transform: translateY(-50%);
+            font-size: 20rem;
+            color: rgba(255, 255, 255, 0.03);
+            pointer-events: none;
+        }
+
+        .offer-container-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .offer-left-card {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .offer-img-box {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-gold);
+            overflow: hidden;
+            box-shadow: var(--glow-gold);
+            flex-shrink: 0;
+        }
+
+        .offer-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .offer-text-details h4 {
+            color: var(--accent-gold);
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        .offer-text-details h2 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: #ffffff;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .offer-text-details p {
+            color: var(--text-off-white);
+            margin-top: 10px;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .offer-discount-badge {
+            width: 160px;
+            height: 160px;
+            background: linear-gradient(135deg, var(--primary-red), var(--primary-dark-red));
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 3px dashed var(--accent-gold);
+            box-shadow: var(--glow-red);
+            animation: pulseDiscount 2s infinite alternate;
+        }
+
+        @keyframes pulseDiscount {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.08); }
+        }
+
+        .offer-discount-badge .pct {
+            font-family: var(--font-display);
+            font-size: 3.2rem;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 0.9;
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .offer-discount-badge .lbl {
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--accent-gold-light);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* ==========================================================================
+           5. DETAILED SERVICES SECTION WITH REAL IMAGES IN EVERY CARD
+           ========================================================================== */
+        .services-main-section {
+            padding: 100px 6%;
+            background-color: var(--bg-pure-black);
+            position: relative;
+        }
+
+        .section-header-block {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 70px auto;
+        }
+
+        .section-header-block .section-subtitle {
+            color: var(--primary-red);
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .section-header-block .section-title {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 800;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-header-block .divider-line {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+            margin: 20px auto 0 auto;
+            position: relative;
+        }
+
+        .section-header-block .divider-line::after {
+            content: '0c4';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--bg-pure-black);
+            padding: 0 12px;
+            color: var(--primary-red);
+            font-size: 1rem;
+        }
+
+        .services-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Comprehensive Service Card Component */
+        .service-card-item {
+            background: var(--bg-card-dark);
+            border: var(--border-subtle);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .service-card-item:hover {
+            transform: translateY(-12px);
+            background: var(--bg-card-hover);
+            border-color: rgba(212, 175, 55, 0.4);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.8), var(--glow-gold);
+        }
+
+        /* Card Image Container with Hover Zoom & Badge Overlay */
+        .service-card-img-wrap {
+            position: relative;
+            height: 240px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .service-card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+            filter: brightness(0.9) contrast(1.1);
+        }
+
+        .service-card-item:hover .service-card-img-wrap img {
+            transform: scale(1.12);
+            filter: brightness(1.05) contrast(1.2);
+        }
+
+        .service-img-overlay-gradient {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 40%, rgba(20, 20, 20, 0.95) 100%);
+        }
+
+        .service-icon-floating {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: rgba(10, 10, 10, 0.85);
+            border: var(--border-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-gold);
+            font-size: 1.3rem;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card-item:hover .service-icon-floating {
+            background: var(--primary-red);
+            color: #ffffff;
+            border-color: var(--primary-red);
+            transform: rotate(360deg);
+        }
+
+        .service-card-body {
+            padding: 28px 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .service-title-text {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 12px;
+            transition: var(--transition-fast);
+        }
+
+        .service-card-item:hover .service-title-text {
+            color: var(--accent-gold);
+        }
+
+        .service-description-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        .service-features-list {
+            margin-bottom: 25px;
+            border-top: 1px dashed rgba(255,255,255,0.08);
+            padding-top: 15px;
+        }
+
+        .service-features-list li {
+            font-size: 0.85rem;
+            color: var(--text-off-white);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .service-features-list li i {
+            color: var(--primary-red);
+            font-size: 0.8rem;
+        }
+
+        .service-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top: var(--border-subtle);
+            padding-top: 18px;
+        }
+
+        .btn-card-action {
+            color: var(--accent-gold);
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition-fast);
+        }
+
+        .btn-card-action i {
+            transition: var(--transition-fast);
+        }
+
+        .service-card-item:hover .btn-card-action {
+            color: #ffffff;
+        }
+
+        .service-card-item:hover .btn-card-action i {
+            transform: translateX(6px);
+            color: var(--primary-red);
+        }
+
+        /* ==========================================================================
+           6. GALLERY & STYLE SHOWCASE SECTION WITH HIGH QUALITY IMAGES
+           ========================================================================== */
+        .gallery-showcase-section {
+            padding: 90px 6%;
+            background-color: var(--bg-dark-matte);
+            position: relative;
+        }
+
+        .gallery-grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-item-box {
+            position: relative;
+            height: 350px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: var(--border-subtle);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+        }
+
+        .gallery-item-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .gallery-hover-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0,0,0,0) 20%, rgba(5,5,5,0.95) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            opacity: 0;
+            transition: var(--transition-smooth);
+            transform: translateY(20px);
+        }
+
+        .gallery-item-box:hover img {
+            transform: scale(1.15);
+        }
+
+        .gallery-item-box:hover .gallery-hover-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gallery-tag {
+            color: var(--primary-red);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        .gallery-title {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        /* ==========================================================================
+           7. CLIENT TESTIMONIALS & REVIEWS SECTION
+           ========================================================================== */
+        .testimonials-section {
+            padding: 100px 6%;
+            background-color: var(--bg-pure-black);
+            position: relative;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card-box {
+            background: var(--bg-card-dark);
+            border: var(--border-subtle);
+            padding: 35px 30px;
+            border-radius: 16px;
+            position: relative;
+            transition: var(--transition-smooth);
+        }
+
+        .testimonial-card-box:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-8px);
+            box-shadow: var(--glow-gold);
+        }
+
+        .quote-icon-bg {
+            font-size: 3rem;
+            color: rgba(212, 175, 55, 0.15);
+            position: absolute;
+            top: 20px;
+            right: 25px;
+        }
+
+        .star-rating-row {
+            color: var(--accent-gold);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 4px;
+        }
+
+        .review-text-content {
+            font-style: italic;
+            color: var(--text-off-white);
+            font-size: 0.98rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .reviewer-profile-row {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .reviewer-avatar-img {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            border: 2px solid var(--primary-red);
+            object-fit: cover;
+        }
+
+        .reviewer-meta-info h5 {
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .reviewer-meta-info span {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================================================
+           8. MASTER BARBERS TEAM SECTION
+           ========================================================================== */
+        .barber-team-section {
+            padding: 90px 6%;
+            background-color: var(--bg-dark-matte);
+        }
+
+        .team-grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .barber-team-card {
+            background: var(--bg-card-dark);
+            border-radius: 16px;
+            overflow: hidden;
+            border: var(--border-subtle);
+            text-align: center;
+            transition: var(--transition-smooth);
+        }
+
+        .barber-team-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-red);
+            box-shadow: var(--glow-red);
+        }
+
+        .team-img-wrap {
+            height: 320px;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .team-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .barber-team-card:hover .team-img-wrap img {
+            transform: scale(1.1);
+        }
+
+        .team-card-info {
+            padding: 25px 20px;
+        }
+
+        .team-card-info h4 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .team-card-info p {
+            color: var(--accent-gold);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 15px;
+        }
+
+        /* ==========================================================================
+           9. HIGH GRAPHICS BARBER TOOLBAR & FOOTER
+           ========================================================================== */
+        .barber-tools-graphic-strip {
+            background: #000000;
+            padding: 30px 0;
+            border-top: 2px solid var(--primary-red);
+            border-bottom: 2px solid var(--accent-gold);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .tool-icon-interactive {
+            font-size: 2.5rem;
+            color: rgba(255, 255, 255, 0.25);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+        }
+
+        .tool-icon-interactive:hover {
+            color: var(--accent-gold);
+            transform: scale(1.4) rotate(20deg);
+            filter: drop-shadow(0 0 15px var(--accent-gold));
+        }
+
+        /* Footer Main Layout */
+        .site-footer-main {
+            background-color: #030303;
+            position: relative;
+            padding-top: 90px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+        }
+
+        .footer-watermark-bg {
+            position: absolute;
+            bottom: -5%;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 25vw;
+            color: rgba(255, 255, 255, 0.015);
+            pointer-events: none;
+            z-index: 0;
+            font-family: var(--font-display);
+        }
+
+        .footer-content-grid {
+            position: relative;
+            z-index: 2;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 6% 60px 6%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 45px;
+        }
+
+        .footer-col-item h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            color: #ffffff;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-col-item h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 45px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-red), var(--accent-gold));
+        }
+
+        .footer-about-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .footer-contact-details li {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            color: var(--text-off-white);
+            font-size: 0.95rem;
+            margin-bottom: 18px;
+        }
+
+        .footer-contact-details i {
+            color: var(--primary-red);
+            font-size: 1.1rem;
+            margin-top: 4px;
+        }
+
+        .opening-hours-table {
+            width: 100%;
+            font-size: 0.9rem;
+        }
+
+        .opening-hours-table tr {
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+        }
+
+        .opening-hours-table td {
+            padding: 10px 0;
+        }
+
+        .opening-hours-table td.day-name {
+            color: var(--text-off-white);
+            font-weight: 500;
+        }
+
+        .opening-hours-table td.time-val {
+            text-align: right;
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        .footer-bottom-bar {
+            background-color: #000000;
+            padding: 25px 6%;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* Sticky Call Floating Button */
+        .sticky-phone-call-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, var(--primary-red), var(--primary-dark-red));
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            box-shadow: var(--glow-red);
+            z-index: 9999;
+            transition: var(--transition-smooth);
+            border: 2px solid var(--accent-gold);
+            animation: bouncePhone 2.5s infinite;
+        }
+
+        @keyframes bouncePhone {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-12px); }
+            60% { transform: translateY(-6px); }
+        }
+
+        .sticky-phone-call-btn:hover {
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-dark));
+            color: #000000;
+            transform: scale(1.15) rotate(15deg);
+            box-shadow: var(--glow-gold);
+        }
+
+        /* Mobile Responsive Configurations */
+        @media (max-width: 992px) {
+            .hero-section-full {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                padding-top: 60px;
+                padding-bottom: 60px;
+            }
+
+            .hero-content-box {
+                margin-bottom: 50px;
+                max-width: 100%;
+            }
+
+            .hero-sub-text {
+                border-left: none;
+                padding-left: 0;
+            }
+
+            .hero-cta-group {
+                justify-content: center;
+            }
+
+            .hero-stage-visual {
+                width: 360px;
+                height: 360px;
+            }
+
+            .hero-main-title {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-top-info {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+
+            .mobile-hamburger {
+                display: block;
+            }
+
+            .nav-menu-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--bg-pure-black);
+                padding: 30px;
+                border-bottom: 2px solid var(--primary-red);
+            }
+
+            .nav-menu-links.mobile-active {
+                display: flex;
+            }
+
+            .services-cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .offer-left-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. ANIMATED BARBER POLE TOP ACCENT -->
+    <div class="barber-pole-top"></div>
+
+    <!-- 2. TOP INFORMATION BAR -->
+    <div class="header-top-info">
+        <div class="top-info-group">
+            <a href="tel:7027330229" class="top-info-item">
+                <i class="fa-solid fa-phone"></i>
+                <span><strong>702-733-0229</strong></span>
+            </a>
+            <div class="top-info-item">
+                <i class="fa-solid fa-clock"></i>
+                <span>Mon - Sun: 9:00 am - 7:00 pm</span>
+            </div>
+            <div class="top-info-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>2117 W Craig Rd #130, North Las Vegas, NV 89032</span>
+            </div>
+        </div>
+        <div class="top-social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+        </div>
+    </div>
+
+    <!-- 3. MAIN STICKY NAVIGATION BAR -->
+    <nav class="navbar-main">
+        <a href="#" class="brand-logo-wrapper">
+            <div class="brand-logo-icon">
+                <i class="fa-solid fa-scissors"></i>
+            </div>
+            <div class="brand-text-block">
+                <div class="brand-name">HAIR <span>XPRESSIONS</span></div>
+                <div class="brand-tagline">Luxury Barber & Styling Studio</div>
+            </div>
+        </a>
+
+        <div class="mobile-hamburger" id="hamburger-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="nav-menu-links" id="nav-links-box">
+            <a href="#home">Home</a>
+            <a href="#offer">Wednesday Offer</a>
+            <a href="#services">Our Services</a>
+            <a href="#gallery">Style Gallery</a>
+            <a href="#team">Master Barbers</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+            <a href="tel:7027330229" class="btn-header-cta"><i class="fa-solid fa-calendar-check"></i> Book Online</a>
+        </div>
+    </nav>
+
+    <!-- 4. ULTRA-LUXURY FULL HERO SECTION WITH LIVE GRAPHICS -->
+    <section class="hero-section-full" id="home">
+        <!-- Background Layer with Real Barber Photography -->
+        <div class="hero-bg-layer"></div>
+        <div class="hero-overlay-graphic"></div>
+        <i class="fa-solid fa-scissors hero-watermark-scissors"></i>
+
+        <!-- Hero Text Content -->
+        <div class="hero-content-box">
+            <div class="hero-badge-pill">
+                <i class="fa-solid fa-crown" style="color: var(--accent-gold);"></i>
+                <span>Premier Salon Experience in North Las Vegas</span>
+            </div>
+            <h1 class="hero-main-title">
+                Precision Cuts & <br>
+                <span class="gradient-text-red">Master Barbering</span> <br>
+                <span class="gold-accent">Redefined for You</span>
+            </h1>
+            <p class="hero-sub-text">
+                Step into Hair Xpressions Salon where traditional craftsmanship meets modern luxury styling. Experience precision hair cuts, razor fades, beard sculpts, and exclusive keratin treatments delivered by North Las Vegas' finest master stylists.
+            </p>
+            <div class="hero-cta-group">
+                <a href="tel:7027330229" class="btn-gold-glow">
+                    <i class="fa-solid fa-calendar-alt"></i> Book Appointment Now
+                </a>
+                <a href="#services" class="btn-outline-white">
+                    <i class="fa-solid fa-layer-group"></i> Explore Services
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Side Interactive Visual Stage Box -->
+        <div class="hero-stage-visual">
+            <div class="stage-orbit-ring-1"></div>
+            <div class="stage-orbit-ring-2"></div>
+
+            <i class="fa-solid fa-scissors hero-cutting-icon-fx"></i>
+
+            <div class="hero-image-frame">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=85" alt="Master Barber Executing Precision Haircut">
+            </div>
+
+            <!-- Falling Hair Animation Particles -->
+            <div class="hair-strand-particle" style="left: 20%; top: 15%;"></div>
+            <div class="hair-strand-particle" style="left: 75%; top: 25%;"></div>
+            <div class="hair-strand-particle" style="left: 45%; top: 10%;"></div>
+
+            <!-- Stage Floating Stat Card -->
+            <div class="stage-stat-badge">
+                <i class="fa-solid fa-award"></i>
+                <div class="stat-badge-info">
+                    <h4>100% Guaranteed</h4>
+                    <p>Precision & Perfection</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. WEDNESDAY EXCLUSIVE OFFER BANNER -->
+    <section class="offer-banner-section" id="offer">
+        <i class="fa-solid fa-percent offer-bg-graphic"></i>
+        <div class="offer-container-inner">
+            <div class="offer-left-card">
+                <div class="offer-img-box">
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=400&q=80" alt="Wednesday Men Hair Cut Offer">
+                </div>
+                <div class="offer-text-details">
+                    <h4><i class="fa-solid fa-fire"></i> Wednesday Special Deal</h4>
+                    <h2>10% OFF ALL MEN'S HAIR CUTS</h2>
+                    <p><i class="fa-solid fa-circle-exclamation" style="color: var(--accent-gold);"></i> Take advantage — Must book online for this exclusive offer!</p>
+                </div>
+            </div>
+
+            <div class="offer-discount-badge">
+                <span class="pct">10%</span>
+                <span class="lbl">OFF</span>
+            </div>
+
+            <div>
+                <a href="tel:7027330229" class="btn-gold-glow" style="background: #ffffff; color: #000; font-weight: 900;">
+                    <i class="fa-solid fa-bolt"></i> Claim Offer Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. COMPREHENSIVE SERVICES SECTION WITH REAL ONLINE IMAGES IN EVERY SINGLE CARD -->
+    <section class="services-main-section" id="services">
+        <div class="section-header-block">
+            <span class="section-subtitle">Crafting Unmatched Perfection</span>
+            <h2 class="section-title">Our Premium Services</h2>
+            <div class="divider-line"></div>
+        </div>
+
+        <div class="services-cards-grid">
+
+            <!-- Card 1: Hair Coloring Services -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Hair Coloring Services">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Hair Coloring Services</h3>
+                    <p class="service-description-text">
+                        Transforming your hair color by using different techniques such as Balayage, Foiling, & sassy highlights. From a subtle effect to a dramatic look, we achieve vibrant dimensions with pure art!
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Custom Balayage & Highlights</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Premium Low-Damage Dye Formula</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Color Glossing & Toning Finish</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Book Hair Color</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Hair Extensions -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Hair Extensions">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Hair Extensions</h3>
+                    <p class="service-description-text">
+                        Add volume & length to your look with our premium line of Hair Extensions. Our tape-in & micro-loop extensions are 100% Indian Virgin Remy Hair for that chic & sexy look you’ve been waiting for!
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> 100% Indian Virgin Remy Hair</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Seamless Tape-In & Clip-In Installation</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Natural Blend & Maximum Longevity</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Book Extensions</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Haircut and Styling -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Haircut and Styling">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Haircut and Styling</h3>
+                    <p class="service-description-text">
+                        It is not just a job, it is an art and pleasure to work with women's and men's hair! Whether it’s adding layers, texturizing your ends, or a trim to bring health back to your hair.
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Custom Precision Cut & Layering</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Professional Blowout & Thermal Styling</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Individual Face-Shape Consultation</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Book Haircut</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Wedding & Special Events -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Wedding and Special Events Styling">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Wedding & Special Events</h3>
+                    <p class="service-description-text">
+                        Are you attending a wedding or are you even the bride? We are ready to accommodate group parties and make your special day flawless with royal updos & glamour styling!
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Bridal Updos & Red-Carpet Glamour</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Group Bridal Party Packages</li>
+                        <li><i class="fa-solid fa-check-circle"></i> On-Site & In-Salon Options</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Book Event Styling</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5: Professional Stylists -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" alt="Professional Stylists">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Professional Stylists</h3>
+                    <p class="service-description-text">
+                        Our experienced staff will guide you to find your ideal hair cut & style. We ensure that each & every stylist knows what they do and master all hair types!
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Certified Master Barber & Colorists</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Tailored Trend Advice & Hair Health</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Friendly, Professional Atmosphere</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Meet Stylists</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6: Hair Treatments -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=80" alt="Hair Treatments & Olaplex">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-pump-soap"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Hair Treatments</h3>
+                    <p class="service-description-text">
+                        Relax & Enjoy a soothing hair treatment. Our Olaplex treatment will revive your strands with shine & moisture. Maintaining healthy hair is our biggest priority!
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Intensive Bond-Building Olaplex</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Deep Moisture Scalp & Strand Therapy</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Heat Protection & Frizz Control</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Book Treatment</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 7: Brazilian Blowout Keratin -->
+            <div class="service-card-item">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80" alt="Brazilian Blowout Keratin Treatments">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text">Brazilian Blowout Keratin</h3>
+                    <p class="service-description-text">
+                        Absolutly new technology, absolutely exclusive service for our clients! Get silky smooth, mirror-shine, zero-frizz hair that lasts for months.
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Up to 12 Weeks of Smooth, Frizz-Free Hair</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Reduces Daily Blow-Drying Time by 50%</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Safe for Color-Treated Hair</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action">
+                            <span>Book Keratin</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 8: Men's Cuts & Razor Fade -->
+            <div class="service-card-item" style="border: 2px solid var(--primary-red);">
+                <div class="service-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Men's Cuts and Razor Fades">
+                    <div class="service-img-overlay-gradient"></div>
+                    <div class="service-icon-floating" style="background: var(--primary-red); color: #fff;">
+                        <i class="fa-solid fa-person"></i>
+                    </div>
+                </div>
+                <div class="service-card-body">
+                    <h3 class="service-title-text" style="color: var(--accent-gold);">Men's Cuts & Razor Lineups</h3>
+                    <p class="service-description-text">
+                        Sharp skin fades, hot-towel razor shaves, line-ups, and custom beard sculpting designed for modern gentlemen who appreciate precision detailing.
+                    </p>
+                    <ul class="service-features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Precision Skin Fade & Taper Cuts</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Hot Towel Straight Razor Beard Sculpt</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Wednesday 10% Discount Eligible!</li>
+                    </ul>
+                    <div class="service-card-footer">
+                        <a href="tel:7027330229" class="btn-card-action" style="color: var(--primary-red);">
+                            <span>Book Men's Cut</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. STYLE GALLERY SECTION -->
+    <section class="gallery-showcase-section" id="gallery">
+        <div class="section-header-block">
+            <span class="section-subtitle">Real Master Work</span>
+            <h2 class="section-title">Style Showcase Gallery</h2>
+            <div class="divider-line"></div>
+        </div>
+
+        <div class="gallery-grid-layout">
+            <div class="gallery-item-box">
+                <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Precision Skin Fade">
+                <div class="gallery-hover-overlay">
+                    <span class="gallery-tag">Master Barber</span>
+                    <h3 class="gallery-title">Precision Skin Fade & Beard Sculpt</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item-box">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Balayage Color Glamour">
+                <div class="gallery-hover-overlay">
+                    <span class="gallery-tag">Color Artistry</span>
+                    <h3 class="gallery-title">Luxury Balayage & Blowout</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item-box">
+                <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Hot Towel Razor Lineup">
+                <div class="gallery-hover-overlay">
+                    <span class="gallery-tag">Razor Craft</span>
+                    <h3 class="gallery-title">Classic Hot Towel Shave</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item-box">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Bridal Hair Styling">
+                <div class="gallery-hover-overlay">
+                    <span class="gallery-tag">Special Events</span>
+                    <h3 class="gallery-title">Royal Bridal Updo</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. OUR MASTER BARBERS TEAM -->
+    <section class="barber-team-section" id="team">
+        <div class="section-header-block">
+            <span class="section-subtitle">Meet Our Experts</span>
+            <h2 class="section-title">Master Stylists & Barbers</h2>
+            <div class="divider-line"></div>
+        </div>
+
+        <div class="team-grid-layout">
+            <div class="barber-team-card">
+                <div class="team-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=80" alt="Senior Master Barber">
+                </div>
+                <div class="team-card-info">
+                    <h4>Marcus Vance</h4>
+                    <p>Senior Master Barber</p>
+                    <a href="tel:7027330229" class="btn-card-action" style="justify-content: center;">Book With Marcus</a>
+                </div>
+            </div>
+
+            <div class="barber-team-card">
+                <div class="team-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80" alt="Lead Color Specialist">
+                </div>
+                <div class="team-card-info">
+                    <h4>Elena Rostova</h4>
+                    <p>Lead Color & Extensions Specialist</p>
+                    <a href="tel:7027330229" class="btn-card-action" style="justify-content: center;">Book With Elena</a>
+                </div>
+            </div>
+
+            <div class="barber-team-card">
+                <div class="team-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Stylist & Fade Specialist">
+                </div>
+                <div class="team-card-info">
+                    <h4>David Miller</h4>
+                    <p>Fade & Razor Lineup Specialist</p>
+                    <a href="tel:7027330229" class="btn-card-action" style="justify-content: center;">Book With David</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CLIENT TESTIMONIALS REVIEWS -->
+    <section class="testimonials-section" id="reviews">
+        <div class="section-header-block">
+            <span class="section-subtitle">What Our Clients Say</span>
+            <h2 class="section-title">Client Reviews</h2>
+            <div class="divider-line"></div>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card-box">
+                <i class="fa-solid fa-quote-right quote-icon-bg"></i>
+                <div class="star-rating-row">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text-content">
+                    "Hands down the absolute best barber shop in North Las Vegas! The Wednesday 10% discount on men's cuts is fantastic, and the razor fade is always 100% sharp!"
+                </p>
+                <div class="reviewer-profile-row">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" class="reviewer-avatar-img" alt="Client Reviewer">
+                    <div class="reviewer-meta-info">
+                        <h5>James Rodriguez</h5>
+                        <span>Verified Customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card-box">
+                <i class="fa-solid fa-quote-right quote-icon-bg"></i>
+                <div class="star-rating-row">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text-content">
+                    "I got the Brazilian Blowout Keratin treatment and my hair has never felt so silky smooth! Hair Xpressions Salon is my go-to salon forever now!"
+                </p>
+                <div class="reviewer-profile-row">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" class="reviewer-avatar-img" alt="Client Reviewer">
+                    <div class="reviewer-meta-info">
+                        <h5>Sarah Jenkins</h5>
+                        <span>Regular Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card-box">
+                <i class="fa-solid fa-quote-right quote-icon-bg"></i>
+                <div class="star-rating-row">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text-content">
+                    "The team prepared our entire bridal group for my sister's wedding. Professional staff, incredible updos, and top-tier hospitality!"
+                </p>
+                <div class="reviewer-profile-row">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" class="reviewer-avatar-img" alt="Client Reviewer">
+                    <div class="reviewer-meta-info">
+                        <h5>Emily Watson</h5>
+                        <span>Bridal Client</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. ANIMATED GRAPHIC TOOLBAR -->
+    <div class="barber-tools-graphic-strip">
+        <i class="fa-solid fa-scissors tool-icon-interactive" title="Precision Scissors"></i>
+        <i class="fa-solid fa-razor tool-icon-interactive" title="Straight Razor"></i>
+        <i class="fa-solid fa-comb tool-icon-interactive" title="Styling Comb"></i>
+        <i class="fa-solid fa-spray-can tool-icon-interactive" title="Hair Spray"></i>
+        <i class="fa-solid fa-wind tool-icon-interactive" title="Blow Dryer"></i>
+        <i class="fa-solid fa-pump-soap tool-icon-interactive" title="Treatment Shampoo"></i>
+        <i class="fa-solid fa-scissors tool-icon-interactive" title="Haircut Scissors"></i>
+    </div>
+
+    <!-- 11. SITE FOOTER -->
+    <footer class="site-footer-main" id="contact">
+        <div class="footer-watermark-bg">XPRESSIONS</div>
+
+        <div class="footer-content-grid">
+            <div class="footer-col-item">
+                <h3>Hair Xpressions Salon</h3>
+                <p class="footer-about-text">
+                    Your premier destination for luxury styling, master haircuts, balayage coloring, and full-service salon treatments in North Las Vegas.
+                </p>
+                <div class="top-social-links" style="margin-top: 20px;">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col-item">
+                <h3>Contact & Location</h3>
+                <ul class="footer-contact-details">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>2117 W Craig Rd #130<br>North Las Vegas, NV 89032</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span><a href="tel:7027330229">702-733-0229</a></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@hairxpressionssalon.com</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col-item">
+                <h3>Salon Hours</h3>
+                <table class="opening-hours-table">
+                    <tr>
+                        <td class="day-name">Monday - Tuesday</td>
+                        <td class="time-val">9:00 am - 7:00 pm</td>
+                    </tr>
+                    <tr>
+                        <td class="day-name">Wednesday</td>
+                        <td class="time-val">9:00 am - 7:00 pm (10% OFF!)</td>
+                    </tr>
+                    <tr>
+                        <td class="day-name">Thursday - Sunday</td>
+                        <td class="time-val">9:00 am - 7:00 pm</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+            <p>Copyright &copy; 2026 Hair Xpressions Salon. All Rights Reserved. Crafted for Ultimate Competition Performance.</p>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING PHONE CALL BUTTON -->
+    <a href="tel:7027330229" class="sticky-phone-call-btn" title="Call Hair Xpressions Salon">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <!-- JAVASCRIPT FOR NAVIGATION INTERACTION -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const navLinksBox = document.getElementById('nav-links-box');
+
+        hamburgerBtn.addEventListener('click', () => {
+            navLinksBox.classList.toggle('mobile-active');
+        });
+    </script>
+</body>
+</html>
